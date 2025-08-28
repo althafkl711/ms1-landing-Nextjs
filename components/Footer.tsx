@@ -36,7 +36,7 @@ export default function Footer() {
             <h3 className="font-bold mb-4 text-lg">Contact Info</h3>
             <ul className="space-y-4 text-gray-300">
               <li className="flex items-center"><Phone className="h-4 w-4 mr-3 text-blue-400" /> <span className="text-white font-medium">+966 57 030 9983</span></li>
-              <li className="flex items-center"><Mail className="h-4 w-4 mr-3 text-blue-400" /> <span>hello@ms1coldchain.com</span></li>
+              <li className="flex items-center"><Mail className="h-4 w-4 mr-3 text-blue-400" /> <span>muhammadsaleef@markazsulaiman.com</span></li>
               <li className="flex items-center"><MapPin className="h-4 w-4 mr-3 text-blue-400" /> <span>Jeddah • Riyadh • Dammam</span></li>
             </ul>
           </div>

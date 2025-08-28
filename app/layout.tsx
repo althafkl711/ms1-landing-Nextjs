@@ -15,14 +15,27 @@ export const metadata: Metadata = {
     description:
       'Integrated cold chain solutions across Saudi Arabia: maintenance, bodies, chillers, cold stores.',
     type: 'website',
-    url: 'https://example.com',
+    url: 'https://ms1coldchain.com',
+  },
+  icons: {
+    icon: '/logo-short.svg',             
+    
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'MS1 Cold Chain Technologies',
+    description:
+      'Integrated cold chain solutions across Saudi Arabia: maintenance, bodies, chillers, cold stores.',
+    site: '@yourtwitterhandle',      // optional
+    creator: '@yourtwitterhandle',   // optional
+    images: ['/social-card.png'],    // optional social share image in public/
   },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-     <head>
+      <head>
         <link
           href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
           rel="stylesheet"
@@ -33,11 +46,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-screen bg-white text-gray-900">
-        {/* Header and Footer are Client Components */}
         <Header />
-        <main>
-          {children}
-        </main>
+        <main>{children}</main>
         <Footer />
       </body>
     </html>
