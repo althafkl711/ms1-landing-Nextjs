@@ -1,0 +1,15 @@
+
+
+@import "tailwindcss";
+
+/* Smooth scroll + font smoothing */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    /* -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale; */
+  /* font-family: 'Poppins', sans-serif; */
+  font-family: 'Rubik', sans-serif;
+}
