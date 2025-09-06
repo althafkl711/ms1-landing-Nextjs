@@ -18,7 +18,9 @@ export const metadata: Metadata = {
     url: 'https://ms1coldchain.com',
   },
   icons: {
-    icon: '/logo-short.svg',             
+    icon: '/favicon.svg',  
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",           
     
   },
   twitter: {
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
       'Integrated cold chain solutions across Saudi Arabia: maintenance, bodies, chillers, cold stores.',
     site: '@yourtwitterhandle',      // optional
     creator: '@yourtwitterhandle',   // optional
-    images: ['/social-card.png'],    // optional social share image in public/
+    images: ['/favicon-96x96.png'],    // optional social share image in public/
   },
 }
 
