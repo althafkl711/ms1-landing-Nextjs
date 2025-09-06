@@ -1,10 +1,6 @@
-import type { Metadata } from 'next'
-import HomeSection from '../components/sections/HomeSection'
-
-export const metadata: Metadata = {
-  title: 'Home',
-}
+// app/page.tsx
+import { redirect } from 'next/navigation';
 
 export default function Page() {
-  return <HomeSection />
+  redirect('/en');
 }

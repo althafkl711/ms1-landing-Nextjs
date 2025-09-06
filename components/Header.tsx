@@ -1,31 +1,36 @@
-// =============================
-// components/Header.tsx (Next.js version)
-// =============================
 'use client'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Snowflake, Menu, X, Phone } from 'lucide-react'
+import { Menu, X, Phone } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { useTranslations } from 'next-intl';
+import LanguageSwitcher from './LocaleSwitcher';
 
-const navigation = [
-  { name: 'Home', href: '/' },
-  { name: 'Services', href: '/services' },
-  { name: 'Projects', href: '/projects' },
-  { name: 'About Us', href: '/about' },
-  { name: 'Contact', href: '/contact' },
-]
+const navigationKeys = ['home', 'services', 'projects', 'about', 'contact'];
 
 export default function Header() {
+  const t = useTranslations('Header');
   const pathname = usePathname()
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+
+  const navigation = navigationKeys.map((key) => {
+    let href = '/';
+    switch (key) {
+      case 'services': href = '/services'; break;
+      case 'projects': href = '/projects'; break;
+      case 'about': href = '/about'; break;
+      case 'contact': href = '/contact'; break;
+    }
+    return { name: t(key), href };
+  });
 
   return (
     <motion.header
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className="bg-white/80 backdrop-blur-lg shadow-sm  sticky top-0 z-50"
+      className="bg-white/80 backdrop-blur-lg shadow-sm sticky top-0 z-50"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
@@ -36,13 +41,9 @@ export default function Header() {
             whileTap={{ scale: 0.95 }}
           >
             <Link href="/" className="flex items-center space-x-3">
-              <motion.div
-              
-                
-              >
+              <motion.div>
                 <img src="/logo-color.svg" alt="logo" className='h-[32px]'/>
               </motion.div>
-              
             </Link>
           </motion.div>
 
@@ -77,18 +78,21 @@ export default function Header() {
             ))}
           </nav>
 
-          {/* Desktop Phone Button */}
+          {/* Desktop Phone + Language Switcher */}
           <motion.div
             className="hidden md:flex items-center space-x-4"
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.5 }}
           >
+            <LanguageSwitcher />
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Button size="sm" variant="outline" className="hover:bg-blue-50 transition-colors">
-                <Phone className="h-4 w-4 mr-2" />
-                +966 57 030 9983
-              </Button>
+              <a href="tel:+966570309983"> 
+                <Button size="sm" variant="outline" className="hover:bg-blue-50 transition-colors flex flex-row items-center">
+                  <Phone className="h-4 w-4 mr-2" />
+                  <span dir="ltr">{t('phone')}</span>
+                </Button>
+              </a>
             </motion.div>
           </motion.div>
 
@@ -97,7 +101,7 @@ export default function Header() {
             <motion.div whileTap={{ scale: 0.9 }}>
               <Button
                 variant="ghost"
-                size="sm"
+                size="lg"
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               >
                 <AnimatePresence mode="wait">
@@ -109,7 +113,7 @@ export default function Header() {
                       exit={{ rotate: 90, opacity: 0 }}
                       transition={{ duration: 0.2 }}
                     >
-                      <X className="h-5 w-5" />
+                      <X className="!h-7 !w-7" />
                     </motion.div>
                   ) : (
                     <motion.div
@@ -119,7 +123,7 @@ export default function Header() {
                       exit={{ rotate: -90, opacity: 0 }}
                       transition={{ duration: 0.2 }}
                     >
-                      <Menu className="h-5 w-5" />
+                      <Menu className="!h-7 !w-7" />
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -160,6 +164,11 @@ export default function Header() {
                     </Link>
                   </motion.div>
                 ))}
+
+                {/* Mobile Language Switcher */}
+                <div className="mt-2 px-3">
+                  <LanguageSwitcher />
+                </div>
               </div>
             </motion.div>
           )}

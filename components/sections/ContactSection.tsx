@@ -1,10 +1,8 @@
-
-
 "use client";
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Building, ArrowRight } from "lucide-react";
+import { Phone, Mail, MapPin, ArrowRight } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
@@ -14,6 +12,7 @@ import { Button } from "@/components/ui/button";
 
 import { db } from "../../lib/firebase"; // 👈 Firestore
 import { collection, addDoc, Timestamp } from "firebase/firestore";
+import { useTranslations } from "next-intl"; // 👈 Translation hook
 
 const pageVariants = {
   initial: { opacity: 0, x: 100 },
@@ -22,6 +21,8 @@ const pageVariants = {
 };
 
 export default function ContactPage() {
+  const t = useTranslations("ContactPage");
+
   // form state
   const [form, setForm] = useState({ name: "", email: "", phone: "", service: "", message: "" });
   const [loading, setLoading] = useState(false);
@@ -39,11 +40,11 @@ export default function ContactPage() {
         ...form,
         createdAt: Timestamp.now(),
       });
-      setSuccess("✅ Message sent successfully!");
+      setSuccess(t("form.success"));
       setForm({ name: "", email: "", phone: "", service: "", message: "" });
     } catch (err) {
       console.error("Error submitting contact form:", err);
-      setSuccess("❌ Failed to send message. Try again.");
+      setSuccess(t("form.error"));
     }
     setLoading(false);
   };
@@ -65,45 +66,42 @@ export default function ContactPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <Badge className="mb-4 bg-blue-100 text-blue-700">Contact Us</Badge>
-          <h1 className="text-5xl font-bold text-gray-900 mb-6">Get in Touch</h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Ready to optimize your cold chain operations? Our team is here to help you find the perfect solution.
-          </p>
+          <Badge className="mb-4 bg-blue-100 text-blue-700">{t("badge")}</Badge>
+          <h1 className="text-5xl font-bold text-gray-900 mb-6">{t("title")}</h1>
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto">{t("subtitle")}</p>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          {/* Left Side: Contact Info + Facility Visual */}
+          {/* Left Side: Contact Info */}
           <motion.div initial={{ opacity: 0, x: -50 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2, duration: 0.8 }}>
-            {/* Contact Info Card */}
             <Card className="mb-8 hover:shadow-xl transition-all duration-500 border-1 border-blue-100">
               <CardHeader>
                 <CardTitle className="text-2xl flex items-center space-x-3">
                   <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
                     <Phone className="h-5 w-5 text-blue-600" />
                   </div>
-                  <span>Contact Information</span>
+                  <span>{t("info.title")}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-6">
                 {[
                   {
                     icon: <Phone className="h-5 w-5 text-blue-600" />,
-                    label: "Hotline",
-                    value: "+966 57 030 9983",
-                    description: "24/7 Emergency Support",
+                    label: t("info.hotline.label"),
+                    value: t("info.hotline.value"),
+                    description: t("info.hotline.desc"),
                   },
                   {
                     icon: <Mail className="h-5 w-5 text-blue-600" />,
-                    label: "Email",
-                    value: "muhammadsaleef@markazsulaiman.com",
-                    description: "Get a response within 24 hours",
+                    label: t("info.email.label"),
+                    value: t("info.email.value"),
+                    description: t("info.email.desc"),
                   },
                   {
                     icon: <MapPin className="h-5 w-5 text-blue-600" />,
-                    label: "Branches",
-                    value: "Jeddah (HQ), Riyadh, Dammam, Makkah",
-                    description: "+ more locations coming soon",
+                    label: t("info.branches.label"),
+                    value: t("info.branches.value"),
+                    description: t("info.branches.desc"),
                   },
                 ].map((contact, index) => (
                   <motion.div
@@ -126,33 +124,6 @@ export default function ContactPage() {
                 ))}
               </CardContent>
             </Card>
-
-            {/* Facility Visual Card */}
-            {/* <motion.div
-              className="bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl p-8 text-center relative overflow-hidden shadow-xl"
-              whileHover={{ scale: 1.02 }}
-              transition={{ duration: 0.3 }}
-            >
-              <div className="absolute inset-0 opacity-20">
-                <div
-                  className="absolute inset-0"
-                  style={{
-                    backgroundImage: `url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.2'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3C/g%3E%3C/svg%3E")`,
-                  }}
-                />
-              </div>
-              <motion.div
-                animate={{ scale: [1, 1.05, 1], rotateY: [0, 5, 0, -5, 0] }}
-                transition={{ duration: 4, repeat: Infinity }}
-                className="relative z-10"
-              >
-                <Building className="h-24 w-24 text-white mx-auto mb-4 drop-shadow-lg" />
-              </motion.div>
-              <h3 className="text-white text-xl font-bold mb-2 relative z-10">Cold Chain Facility & Logistics Hub</h3>
-              <p className="text-blue-100 relative z-10">State-of-the-art facilities across Saudi Arabia</p>
-              <div className="absolute top-4 right-4 w-6 h-6 bg-white/20 rounded-full" />
-              <div className="absolute bottom-4 left-4 w-4 h-4 bg-white/20 rounded-full" />
-            </motion.div> */}
           </motion.div>
 
           {/* Right Side: Contact Form */}
@@ -163,52 +134,83 @@ export default function ContactPage() {
                   <div className="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
                     <Mail className="h-5 w-5 text-green-600" />
                   </div>
-                  <span>Send us a Message</span>
+                  <span>{t("form.title")}</span>
                 </CardTitle>
-                <CardDescription className="text-md">
-                  Fill out the form below and we&apos;ll get back to you within 24 hours
-                </CardDescription>
+                <CardDescription className="text-md">{t("form.subtitle")}</CardDescription>
               </CardHeader>
 
               <CardContent>
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                      <Label htmlFor="name">Name *</Label>
-                      <Input id="name" className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
-                       value={form.name} onChange={handleChange} 
-                       placeholder="Your full name" required />
+                      <Label htmlFor="name">{t("form.name")}</Label>
+                      <Input
+                        id="name"
+                        className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                        value={form.name}
+                        onChange={handleChange}
+                        placeholder={t("form.placeholders.name")}
+                        required
+                      />
                     </div>
                     <div>
-                      <Label htmlFor="email">Email</Label>
-                      <Input id="email" className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
-                        type="email" value={form.email} onChange={handleChange} placeholder="your.email@company.com" />
+                      <Label htmlFor="email">{t("form.email")}</Label>
+                      <Input
+                        id="email"
+                        type="email"
+                        className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                        value={form.email}
+                        onChange={handleChange}
+                        placeholder={t("form.placeholders.email")}
+                      />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                      <Label htmlFor="phone">Phone *</Label>
-                      <Input id="phone" className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
-                        value={form.phone} onChange={handleChange} placeholder="+966-5-XXXX-XXXX" required />
+                      <Label htmlFor="phone">{t("form.phone")}</Label>
+                      <Input
+                        id="phone"
+                        className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                        value={form.phone}
+                        onChange={handleChange}
+                        placeholder={t("form.placeholders.phone")}
+                        required
+                      />
                     </div>
                     <div>
-                      <Label htmlFor="service">Service Required</Label>
-                      <Input id="service" className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
-                        value={form.service} onChange={handleChange} placeholder="e.g. Reefer Maintenance" />
+                      <Label htmlFor="service">{t("form.service")}</Label>
+                      <Input
+                        id="service"
+                        className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                        value={form.service}
+                        onChange={handleChange}
+                        placeholder={t("form.placeholders.service")}
+                      />
                     </div>
                   </div>
 
                   <div>
-                    <Label htmlFor="message">Message *</Label>
-                    <Textarea id="message" className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
-                        value={form.message} onChange={handleChange} placeholder="Tell us about your cold chain needs..." rows={4} required />
+                    <Label htmlFor="message">{t("form.message")}</Label>
+                    <Textarea
+                      id="message"
+                      className="mt-2 border-gray-200 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                      value={form.message}
+                      onChange={handleChange}
+                      placeholder={t("form.placeholders.message")}
+                      rows={4}
+                      required
+                    />
                   </div>
 
                   {success && <p className="text-sm text-center text-green-600">{success}</p>}
 
-                  <Button type="submit" disabled={loading} className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 text-lg shadow-lg">
-                    {loading ? "Sending..." : "Send Message"}
+                  <Button
+                    type="submit"
+                    disabled={loading}
+                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 text-lg shadow-lg"
+                  >
+                    {loading ? t("form.sending") : t("form.submit")}
                     <motion.div className="ml-2" animate={{ x: [0, 5, 0] }} transition={{ repeat: Infinity, duration: 1.5 }}>
                       <ArrowRight className="h-5 w-5" />
                     </motion.div>

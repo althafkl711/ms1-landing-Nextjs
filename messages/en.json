@@ -1,0 +1,215 @@
+{
+  "LocaleSwitcher": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "Header": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About Us",
+    "contact": "Contact",
+    "phone": "+966 57 030 9983"
+  },
+  "HomePage": {
+    "hero": {
+      "badge": "Saudi Arabia's Leading Cold Chain Provider",
+      "title1": "Smart Refrigeration.",
+      "title2": "Stronger Logistics.",
+      "description": "From reefer servicing to cold store construction — MS1 Cold Chain Technologies keeps your business moving with reliable, SOP-driven solutions across Saudi Arabia.",
+      "requestService": "Request Service",
+      "exploreSolutions": "Explore Solutions",
+      "imageAlt": "Decorative background",
+      "visualText": "Refrigerated Logistics Excellence",
+      "stats": {
+        "trucksServiced": "5000+",
+        "trucksLabel": "Trucks Serviced",
+        "cities": "4+",
+        "citiesLabel": "Cities"
+      }
+    },
+    "services": {
+      "badge": "Our Expertise",
+      "title": "Comprehensive Cold Chain Solutions",
+      "description": "From maintenance to manufacturing, we provide end-to-end cold chain services across Saudi Arabia",
+      "items": {
+        "reefer": {
+          "title": "Reefer Unit Servicing & Maintenance",
+          "description": "Professional maintenance and repair services for refrigerated units with 24/7 support",
+          "features": [
+            "24/7 Support",
+            "Certified Technicians",
+            "Preventive Care"
+          ]
+        },
+        "body": {
+          "title": "Refrigeration Body Manufacturing",
+          "description": "Custom-built refrigerated truck bodies and chiller boxes with Box Craft™ technology",
+          "features": [
+            "Custom Design",
+            "Quality Materials",
+            "Durability Testing"
+          ]
+        },
+        "chiller": {
+          "title": "Chiller Unit Installations",
+          "description": "Installation of new and refurbished chiller units with complete system integration",
+          "features": [
+            "New & Used Units",
+            "System Integration",
+            "Performance Testing"
+          ]
+        },
+        "coldStore": {
+          "title": "Cold Store Construction",
+          "description": "Complete cold storage facility design and construction with advanced temperature control",
+          "features": [
+            "Facility Design",
+            "Construction Management",
+            "Quality Assurance"
+          ]
+        },
+        "fleet": {
+          "title": "Fleet Mechanical & Body Works",
+          "description": "Comprehensive mechanical and bodywork services for your entire logistics fleet",
+          "features": [
+            "Engine Maintenance",
+            "Body Repairs",
+            "Fleet Management"
+          ]
+        }
+      }
+    },
+    "subbrands": {
+      "badge": "Trusted Brands",
+      "title": "Our Sub-Brands",
+      "subtitle": "Specialized solutions under trusted brand names",
+      "brands": {
+        "thermoCare": {
+          "name": "MS1 Thermo Care™",
+          "description": "Specialized service brand for reefer units and preventive maintenance programs."
+        },
+        "boxCraft": {
+          "name": "MS1 Box Craft™",
+          "description": "Refrigerated truck body and chiller box manufacturing with cutting-edge technology."
+        },
+        "coolCare": {
+          "name": "MS1 Cool Care™",
+          "description": "Multi-brand installations & cold store maintenance solutions."
+        }
+      }
+    },
+    "vision": {
+      "badge": "Vision 2035",
+      "title": "Shaping the Future of Cold Chain",
+      "visionCard": {
+        "title": "Our Vision",
+        "description": "To be the leading integrated cold chain solutions provider in the Middle East, enabling smarter logistics through technology, innovation, and service excellence."
+      },
+      "missionCard": {
+        "title": "Our Mission",
+        "items": {
+          "p1": "Deliver reliable cold chain solutions across Saudi Arabia",
+          "p2": "Maintain highest standards in service quality and safety",
+          "p3": "Innovate continuously to meet evolving market needs",
+          "p4": "Build lasting partnerships with our clients"
+        }
+      }
+    },
+    "clients": {
+      "badge": "Client Success",
+      "title": "What Our Clients Say",
+      "subtitle": "Trusted by leading companies across Saudi Arabia",
+      "testimonials": [
+        {
+          "quote": "MS1's Thermo Care service helped us cut breakdowns by 40%. Their preventive maintenance program is exceptional - reliable, fast, and cost-effective.",
+          "company": "Riyadh Transport Co.",
+          "industry": "Logistics & Transportation",
+          "rating": 5
+        },
+        {
+          "quote": "Our dairy fleet uses MS1 Box Craft bodies — they're incredibly durable, lightweight, and perfectly insulated. Outstanding quality and craftsmanship.",
+          "company": "Jeddah Dairy Distributor",
+          "industry": "Food & Beverage",
+          "rating": 5
+        }
+      ]
+    }
+  },
+  "ContactPage": {
+    "badge": "Contact Us",
+    "title": "Get in Touch",
+    "subtitle": "Ready to optimize your cold chain operations? Our team is here to help you find the perfect solution.",
+    "info": {
+      "title": "Contact Information",
+      "hotline": {
+        "label": "Hotline",
+        "value": "+966 57 030 9983",
+        "desc": "24/7 Emergency Support"
+      },
+      "email": {
+        "label": "Email",
+        "value": "muhammadsaleef@markazsulaiman.com",
+        "desc": "Get a response within 24 hours"
+      },
+      "branches": {
+        "label": "Branches",
+        "value": "Jeddah (HQ), Riyadh, Dammam, Makkah",
+        "desc": "+ more locations coming soon"
+      }
+    },
+    "form": {
+      "title": "Send us a Message",
+      "subtitle": "Fill out the form below and we’ll get back to you within 24 hours",
+      "name": "Name *",
+      "email": "Email",
+      "phone": "Phone *",
+      "service": "Service Required",
+      "message": "Message *",
+      "placeholders": {
+        "name": "Your full name",
+        "email": "your.email@company.com",
+        "phone": "+966-5-XXXX-XXXX",
+        "service": "e.g. Reefer Maintenance",
+        "message": "Tell us about your cold chain needs..."
+      },
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "✅ Message sent successfully!",
+      "error": "❌ Failed to send message. Try again."
+    }
+  },
+   "Footer": {
+    "description": "Leading integrated cold chain solutions provider across Saudi Arabia, enabling smarter logistics through technology and service excellence.",
+
+    "branches": {
+      "hq": "Jeddah HQ",
+      "riyadh": "Riyadh",
+      "dammam": "Dammam"
+    },
+
+    "titles": {
+      "brands": "Sub-Brands",
+      "contact": "Contact Info",
+      "links": "Other Links"
+    },
+
+    "brands": {
+      "thermoCare": "MS1 Thermo Care™",
+      "boxCraft": "MS1 Box Craft™",
+      "coolCare": "MS1 Cool Care™"
+    },
+
+    "contact": {
+      "phone": "+966 57 030 9983",
+      "email": "muhammadsaleef@markazsulaiman.com",
+      "locations": "Jeddah • Riyadh • Dammam"
+    },
+
+    "links": {
+      "adminLogin": "Admin Login"
+    },
+
+    "copyright": "All rights reserved."
+  }
+}
