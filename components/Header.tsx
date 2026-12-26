@@ -1,19 +1,34 @@
 'use client'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
+import { usePathname, useSelectedLayoutSegment } from 'next/navigation'
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Phone } from 'lucide-react'
+import { ArrowLeft, Menu, X, Phone } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import LanguageSwitcher from './LocaleSwitcher';
 
 const navigationKeys = ['home', 'services', 'projects', 'about', 'contact'];
 
 export default function Header() {
   const t = useTranslations('Header');
+  const locale = useLocale()
+  const segment = useSelectedLayoutSegment()
   const pathname = usePathname()
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+
+  if (segment === 'admin' || segment === 'admin-login') {
+    return (
+      <div className={`px-4 pt-4 sm:px-8 sm:pt-6 ${segment === 'admin' ? 'bg-gray-50' : 'bg-gray-100'}`}>
+        <Button asChild variant="outline" className="border-gray-200 bg-white text-gray-800 hover:bg-gray-50 focus-visible:ring-blue-500">
+          <Link href={`/${locale}`}>
+            <ArrowLeft aria-hidden="true" className="rtl:rotate-180" />
+            {t('backToWebsite')}
+          </Link>
+        </Button>
+      </div>
+    )
+  }
 
   const navigation = navigationKeys.map((key) => {
     let href = '/';

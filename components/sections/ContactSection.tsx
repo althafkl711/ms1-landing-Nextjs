@@ -10,8 +10,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 
-import { db } from "../../lib/firebase"; // 👈 Firestore
-import { collection, addDoc, Timestamp } from "firebase/firestore";
+import { submitContact } from "@/lib/submitContact";
 import { useTranslations } from "next-intl"; // 👈 Translation hook
 
 const pageVariants = {
@@ -36,10 +35,7 @@ export default function ContactPage() {
     e.preventDefault();
     setLoading(true);
     try {
-      await addDoc(collection(db, "contact-form"), {
-        ...form,
-        createdAt: Timestamp.now(),
-      });
+      await submitContact(form);
       setSuccess(t("form.success"));
       setForm({ name: "", email: "", phone: "", service: "", message: "" });
     } catch (err) {
