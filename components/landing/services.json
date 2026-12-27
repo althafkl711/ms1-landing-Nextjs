@@ -1,0 +1,262 @@
+[
+  {
+    "photo": {
+      "src": "/landing/assets/photos/truck-reefer.jpg",
+      "width": 1100,
+      "height": 733,
+      "alt": "Three MS1 technicians working on reefer units on top of trucks in the workshop."
+    },
+    "name": "Truck reefer repair and maintenance",
+    "description": "MS1 maintains and repairs truck refrigeration units, helping fleet operators restore cooling performance, manage component wear and keep temperature-controlled vehicles ready for work.",
+    "details": [
+      {
+        "title": "Diagnosis and preventive service",
+        "body": "Inspection of cooling operation, fault codes and unit condition. Scheduled work includes engine oil and filters, belts, coolant checks and other maintenance suited to the unit."
+      },
+      {
+        "title": "Mechanical and electrical repairs",
+        "body": "Repair of engines, compressors, refrigeration circuits, airflow components, sensors, controllers and wiring, with the required work explained and approved before proceeding."
+      },
+      {
+        "title": "Testing and handover",
+        "body": "Leak checks and operating verification after repairs, supported by service records and recommendations for worn components, repeat faults and future maintenance."
+      }
+    ],
+    "tag": "Restore performance. Reduce avoidable downtime.",
+    "more": "Support for engine-driven, direct-drive and standby-equipped units, according to model and condition."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/trailer-reefer.jpg",
+      "width": 1100,
+      "height": 733,
+      "alt": "An MS1 technician servicing an open Carrier trailer refrigeration unit."
+    },
+    "name": "Trailer reefer unit servicing",
+    "description": "MS1 provides inspection, maintenance and repair of trailer refrigeration units, supporting fleet operators who depend on stable temperature control over longer transport cycles.",
+    "details": [
+      {
+        "title": "Diagnostics and maintenance",
+        "body": "Assessment of operating condition and fault history, with engine oil and filter service, belt and coolant checks, and preventive attention to components showing wear."
+      },
+      {
+        "title": "Refrigeration and electrical",
+        "body": "Leak testing, refrigerant service and repairs to compressors, airflow systems, sensors, controllers and wiring. Standby operation is checked where fitted."
+      },
+      {
+        "title": "Operating checks and follow-up",
+        "body": "Verification of cooling operation after service, documented repair findings and maintenance recommendations to support dependable trailer operation and future planning."
+      }
+    ],
+    "tag": "Protect the load. Keep the fleet moving.",
+    "more": "Service support for Thermo King and Carrier trailer systems, with work scoped to the unit and application."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/new-reefer.jpg",
+      "width": 437,
+      "height": 291,
+      "alt": "A new white refrigeration unit mounted on the front of an insulated truck box."
+    },
+    "name": "New reefer unit installation",
+    "description": "MS1 supplies and installs new refrigeration units for commercial trucks and vans, matching the unit and installation scope to the vehicle, cargo and required operating temperature.",
+    "details": [
+      {
+        "title": "Application and unit selection",
+        "body": "Assessment of body size, insulation, cargo requirements and vehicle compatibility. Direct-drive, engine-driven and standby options are considered where applicable."
+      },
+      {
+        "title": "Installation and connections",
+        "body": "Professional mounting, brackets and supports, refrigeration piping, electrical connections, controls and drainage, coordinated with the vehicle and insulated cargo body."
+      },
+      {
+        "title": "Commissioning and handover",
+        "body": "Leak checks, system setup and operating verification, followed by basic operating guidance and maintenance recommendations. The selected specification is recorded in the quotation."
+      }
+    ],
+    "tag": "Select. Install. Test. Hand over.",
+    "more": "Installation experience includes Dongin Thermo and Airclima systems. Unit choice depends on the application."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/refurbished-reefer.jpg",
+      "width": 830,
+      "height": 553,
+      "alt": "A white Isuzu truck with a refrigeration unit above the cab, parked in the MS1 workshop."
+    },
+    "name": "Premium refurbished truck reefer units",
+    "description": "MS1 Premium Refurbished reefer units provide a practical option for truck operators seeking chiller or freezer capability, with a defined refurbishment and installation scope.",
+    "details": [
+      {
+        "title": "Sourcing and condition assessment",
+        "body": "Selection of pre-owned units based on model, operating hours, condition and availability. Suitability is assessed against the truck, cargo body and intended temperature requirement."
+      },
+      {
+        "title": "Refurbishment and preparation",
+        "body": "Inspection and repair of engine, refrigeration and electrical systems, replacement of required wear parts, leak checks, cleaning and functional verification within the agreed scope."
+      },
+      {
+        "title": "Supply, fitting and commissioning",
+        "body": "Supply of the selected unit, mounting and connections, control setup and operating checks. Project specifications and maintenance requirements are explained at handover."
+      }
+    ],
+    "tag": "Refurbishment with a clear working scope.",
+    "more": "Model, engine hours, temperature capability, refurbishment scope and warranty are confirmed in the quotation."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/truck-box.jpg",
+      "width": 1100,
+      "height": 733,
+      "alt": "A white pickup with a new insulated box, beside other truck boxes in the workshop."
+    },
+    "name": "Refrigerated truck box manufacturing",
+    "description": "MS1 manufactures insulated truck boxes for temperature-controlled transport, developing the body layout and material specification around the vehicle and the customer’s operating needs.",
+    "details": [
+      {
+        "title": "Body design and materials",
+        "body": "Definition of dimensions, insulation and panel construction, door arrangement and mounting requirements. Interior finishes, flooring and reinforcements are selected for the application."
+      },
+      {
+        "title": "Fabrication and finishing",
+        "body": "Insulated panel assembly, structural work, floor and door installation, seals and hardware. Lighting, drainage, partitions and other accessories are included when specified."
+      },
+      {
+        "title": "Mounting and final inspection",
+        "body": "Installation on a suitable chassis, coordination of reefer mounting provisions, and checks of doors, seals, finishes and fittings before customer handover."
+      }
+    ],
+    "tag": "Built around the vehicle. Prepared for the cargo.",
+    "more": "Dimensions, materials, insulation and optional fittings are agreed in the approved project specification."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/refurbished-box.jpg",
+      "width": 960,
+      "height": 640,
+      "alt": "Two MS1 technicians working on a refrigerated box behind the cab of a red truck."
+    },
+    "name": "Refurbished refrigerated boxes",
+    "description": "MS1 refurbishes and supplies pre-owned refrigerated truck boxes, helping customers restore usable condition and evaluate a practical alternative to a new body.",
+    "details": [
+      {
+        "title": "Condition and suitability",
+        "body": "Assessment of structure, panels, floor, doors, seals and insulation condition, with the required restoration scope considered against the vehicle and intended cargo application."
+      },
+      {
+        "title": "Repair and restoration",
+        "body": "Panel and floor repairs, door-seal and hardware renewal, interior finishing and exterior restoration as required. Necessary reinforcement and mounting work are identified during assessment."
+      },
+      {
+        "title": "Installation and integration",
+        "body": "Mounting to a suitable truck chassis, coordination with the selected reefer unit, and final checks of doors, seals, fittings and the agreed installation scope."
+      }
+    ],
+    "tag": "Box-only or complete box and reefer packages.",
+    "more": "Availability, dimensions, condition, repair scope and project terms are confirmed after inspection."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/van-insulation.jpg",
+      "width": 488,
+      "height": 325,
+      "alt": "The back of a van with its cargo space fully lined in white insulation."
+    },
+    "name": "Premium van insulation",
+    "description": "MS1 converts commercial van cargo spaces into insulated compartments, combining insulation and fiberglass finishing with refrigeration installation when included in the project.",
+    "details": [
+      {
+        "title": "Vehicle assessment and planning",
+        "body": "Review of cargo requirements, internal space, operating temperature and access needs. Insulation thickness and the proposed compartment layout are agreed before work begins."
+      },
+      {
+        "title": "Insulation and interior finish",
+        "body": "Insulation and fiberglass lining to the specified areas, with floor finishing, door treatment, joints and drainage addressed as required for the chosen configuration."
+      },
+      {
+        "title": "Reefer integration and checks",
+        "body": "Coordination of evaporator position, piping and electrical routes where a unit is included, followed by checks of finishes, doors and the agreed refrigeration installation."
+      }
+    ],
+    "tag": "Insulated cargo space. Practical daily operation.",
+    "more": "Vehicle models, usable dimensions, insulation scope and cooling requirements are confirmed for each project."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/cabin-ac.jpg",
+      "width": 1100,
+      "height": 733,
+      "alt": "An MS1 technician checking the air conditioning of a white Isuzu truck with gauges."
+    },
+    "name": "Truck cabin air conditioning",
+    "description": "MS1 diagnoses, services and repairs truck cabin air-conditioning systems, helping fleet operators address poor cooling and support driver comfort during daily operations.",
+    "details": [
+      {
+        "title": "System diagnosis",
+        "body": "Cooling-performance checks, refrigerant leak testing and fault finding across the refrigeration circuit, airflow system, electrical supply and control components."
+      },
+      {
+        "title": "Service and component repairs",
+        "body": "Refrigerant service and repairs to compressors, condensers, evaporators, blower motors, hoses, seals and controls as required, with findings explained before approval."
+      },
+      {
+        "title": "Testing and installation options",
+        "body": "Post-service cooling and operating checks, plus replacement or additional cabin AC installation options where compatible with the truck and the customer’s requirements."
+      }
+    ],
+    "tag": "Comfort for the driver. Readiness for the journey.",
+    "more": "Repair and installation scope is agreed after assessment of the truck and its existing AC system."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/fleet.jpg",
+      "width": 1100,
+      "height": 733,
+      "alt": "An MS1 technician, seen from behind, repairing a refrigeration unit on a truck."
+    },
+    "name": "Fleet maintenance and emergency support",
+    "description": "MS1 supports fleet operators with planned maintenance, breakdown coordination and service follow-up, helping organize workshop work around vehicle usage and cargo priorities.",
+    "details": [
+      {
+        "title": "Planned service and AMC options",
+        "body": "Preventive service schedules and maintenance contract options based on unit condition, operating requirements and fleet size. Coverage and exclusions are agreed before commencement."
+      },
+      {
+        "title": "Breakdown coordination",
+        "body": "Assessment of vehicle status and cargo urgency, prioritization of diagnosis, and coordination of approved repair work. Support arrangements are confirmed when a request is received."
+      },
+      {
+        "title": "Records and maintenance follow-up",
+        "body": "Use of service history and inspection findings to flag recurring faults, upcoming maintenance and component wear, with coordinated follow-up between MS1 and the fleet contact."
+      }
+    ],
+    "tag": "Plan the maintenance. Coordinate the response.",
+    "more": "Contract coverage, response arrangements and service location are agreed with each fleet."
+  },
+  {
+    "photo": {
+      "src": "/landing/assets/photos/parts.jpg",
+      "width": 1100,
+      "height": 733,
+      "alt": "An MS1 technician in a blue helmet working over a unit with its parts laid out."
+    },
+    "name": "Spare parts supply and cost optimization",
+    "description": "MS1 sources and supplies spare parts for reefer units and related vehicle cooling systems, helping customers select suitable components within the approved repair scope and budget.",
+    "details": [
+      {
+        "title": "Part identification and matching",
+        "body": "Confirmation of unit model, component reference and relevant electrical or refrigeration specifications to support correct selection and reduce avoidable mismatch."
+      },
+      {
+        "title": "Sourcing and customer options",
+        "body": "Supply of new or serviceable pre-owned components where suitable and available. Part condition, intended use, availability and warranty terms are explained before approval."
+      },
+      {
+        "title": "Value and workshop coordination",
+        "body": "Assessment of practical repair and replacement options, coordination of parts with workshop requirements, and clear purchasing records to support service planning and follow-up."
+      }
+    ],
+    "tag": "The suitable part. A clear repair decision.",
+    "more": "Part specification, condition, availability and applicable warranty are confirmed in the quotation."
+  }
+]
